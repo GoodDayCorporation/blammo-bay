@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blammo Bay - Steer a warship. Sink a fleet.</title>
+<meta name="description" content="Blammo Bay is a naval battle game for iPhone. Steer, aim and fire through rolling seas. Free to start, no ads, plays offline.">
+<style>
+:root{--ink:#0d1b24;--sea:#123a44;--brass:#e2b354;--paper:#f3ecd9;--red:#9c2a22}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.55 -apple-system,system-ui,"Helvetica Neue",sans-serif;color:var(--paper);background:var(--ink)}
+a{color:var(--brass)}
+.hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;background:#0d1b24 url(img/battle.jpg) center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,27,36,.05) 30%,rgba(13,27,36,.96))}
+.hero .in{position:relative;width:100%;max-width:60rem;margin:0 auto;padding:2rem 1.25rem;display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
+.hero img{width:112px;height:112px;border-radius:24px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+h1{margin:0;font-size:clamp(2.4rem,7vw,4.2rem);line-height:1;letter-spacing:.04em;text-transform:uppercase;color:var(--brass)}
+.sub{margin:.4rem 0 0;font-size:1.25rem}
+main{max-width:60rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+.badge{display:inline-block;margin:1rem 0 0;padding:.7rem 1.3rem;border:2px solid var(--brass);border-radius:999px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brass);text-decoration:none}
+.lead{font-size:1.2rem;max-width:40rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:2rem 0}
+.card{background:var(--sea);border:1px solid rgba(226,179,84,.35);border-radius:14px;padding:1.1rem 1.2rem}
+.card h2{margin:0 0 .3rem;font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+.card p{margin:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem}
+.shots img{width:100%;display:block;border-radius:14px;border:1px solid rgba(226,179,84,.35)}
+.free{margin:2rem 0;padding:1.2rem 1.3rem;border-left:5px solid var(--red);background:rgba(255,255,255,.05);border-radius:0 14px 14px 0}
+footer{border-top:1px solid rgba(226,179,84,.25);padding:1.5rem 1.25rem;text-align:center;font-size:.95rem;color:#b9c2c4}
+footer a{margin:0 .6rem}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <img src="img/icon.png" alt="Blammo Bay app icon">
+    <div>
+      <h1>Blammo Bay</h1>
+      <p class="sub">Steer a warship. Sink a fleet.</p>
+      <!-- APPSTORE_LINK: when the app is live, make this a link to its App Store page -->
+      <span class="badge">Coming soon to iPhone</span>
+    </div>
+  </div>
+</header>
+<main>
+  <p class="lead">Take the helm of a small warship and fight on a sea that never sits still. Lay your guns, watch the shells fly, and fire before the swell lifts you off target.</p>
+  <div class="grid">
+    <div class="card"><h2>The career</h2><p>Take contracts from the sea chart. Sink the fleet, win its guns, and grow your ship a size at a time.</p></div>
+    <div class="card"><h2>The sea</h2><p>Rolling swells, storms, night, fog and waterspouts. The waves move your ship and every shell.</p></div>
+    <div class="card"><h2>Quick Play</h2><p>Pick the sea, the fleets and the officers. One fight, straight to sea.</p></div>
+  </div>
+  <div class="shots">
+    <img src="img/spyglass.jpg" alt="Two enemy warships seen through the spyglass">
+    <img src="img/sea.jpg" alt="A warship steaming toward an enemy fleet on a bright sea">
+  </div>
+  <div class="free">
+    <strong>Free to start.</strong> The first job, Quick Play and the first five contracts are free. One purchase of $4.99 opens the rest. No ads. No other purchases. Plays offline.
+  </div>
+</main>
+<footer>
+  <a href="support.html">Support</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Good Day Interactive</p>
+</footer>
+</body>
+</html>
